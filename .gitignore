@@ -1,0 +1,21 @@
+# Runtime secrets and campaign data
+.env
+data/*
+logs/*
+!data/.gitkeep
+!logs/.gitkeep
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+

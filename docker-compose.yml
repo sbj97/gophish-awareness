@@ -1,0 +1,13 @@
+services:
+  gophish:
+    image: gophish/gophish:${GOPHISH_VERSION:-0.12.1}
+    container_name: gophish-awareness
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${ADMIN_PORT:-3333}:3333"
+      - "${PHISH_PORT:-8282}:80"
+    volumes:
+      - ./config/config.json:/opt/gophish/config.json:ro
+      - ./data:/opt/gophish/data
+      - ./logs:/opt/gophish/logs
+
